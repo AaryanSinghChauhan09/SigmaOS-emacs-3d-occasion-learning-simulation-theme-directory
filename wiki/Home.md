@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-occasion-learning-simulation-theme-directory
 
-GitHub description is a placeholder; component scope remains unclassified.
+Emacs 3d occasion learning simulation theme directory — theme/asset registry component for SigmaOS.
 
 ## Overview
 
