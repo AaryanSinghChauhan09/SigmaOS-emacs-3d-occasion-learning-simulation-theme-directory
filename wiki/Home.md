@@ -4,7 +4,7 @@ Emacs 3d occasion learning simulation theme directory — theme/asset registry c
 
 ## Overview
 
-`SigmaOS-emacs-3d-occasion-learning-simulation-theme-directory` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-emacs-3d-occasion-learning-simulation-theme-directory` — Emacs 3D occasion learning simulation theme directory — SigmaOS component. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
