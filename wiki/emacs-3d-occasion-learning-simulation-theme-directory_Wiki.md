@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-occasion-learning-simulation-theme-directory Component Wiki
 
-Emacs 3D occasion learning simulation theme directory — SigmaOS component
+Emacs 3D occasion learning simulation theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
